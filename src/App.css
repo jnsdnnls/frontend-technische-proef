@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+:root {
+  /* Primary */
+  --green-50: hsl(180, 52%, 96%);
+  --green-400: hsl(180, 29%, 50%);
+  --green-900: hsl(180, 14%, 20%);
+
+  /* Neutral */
+  --gray-400: hsl(180, 8%, 52%);
+}
+
+body {
+  font-family: 'League Spartan', sans-serif;
+  background-color: var(--green-50);
+  font-size: 15px;
+}
