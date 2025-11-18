@@ -1,0 +1,56 @@
+.filters {
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.activeFilters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filterTag {
+  background-color: var(--green-50);
+  color: var(--green-400);
+  font-weight: bold;
+  border-radius: 3px;
+  padding: 0 0 0 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  overflow: hidden;
+}
+
+.removeButton {
+  background-color: var(--green-400);
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.removeButton:hover {
+  background-color: var(--green-900);
+}
+
+.clearFilters {
+  background: none;
+  border: none;
+  color: var(--green-900);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.clearFilters:hover {
+  color: var(--green-400);
+}

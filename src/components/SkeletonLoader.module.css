@@ -1,0 +1,67 @@
+.skeletonContainer {
+  display: grid;
+  gap: 20px;
+}
+
+.skeletonCard {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  opacity: 0.7;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.skeletonLogo {
+  width: 88px;
+  height: 88px;
+  background: var(--green-200);
+  border-radius: 50%;
+}
+
+.skeletonContent {
+  flex-grow: 1;
+}
+
+.skeletonLine {
+  height: 14px;
+  background: var(--green-200);
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.skeletonLinePrimary {
+  width: 60%;
+  height: 18px;
+}
+
+.skeletonLineSecondary {
+  width: 80%;
+}
+
+.skeletonTags {
+  display: flex;
+  gap: 10px;
+}
+
+.skeletonTag {
+  height: 24px;
+  width: 70px;
+  background: var(--green-200);
+  border-radius: 4px;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}

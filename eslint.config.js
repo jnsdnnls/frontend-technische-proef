@@ -11,6 +11,14 @@ export default defineConfig([
   {
     files: ['**/*.{ts,tsx}', 'eslint.config.js'],
     ignores: ['node_modules', 'dist', 'public'],
+    rules: {
+      'prettier/prettier': [
+        'error',
+        {
+          endOfLine: 'auto',
+        },
+      ],
+    },
     extends: [
       js.configs.recommended,
       tseslint.configs.recommended,

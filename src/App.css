@@ -3,6 +3,7 @@
 :root {
   /* Primary */
   --green-50: hsl(180, 52%, 96%);
+  --green-200: hsl(180, 29%, 90%);
   --green-400: hsl(180, 29%, 50%);
   --green-900: hsl(180, 14%, 20%);
 
@@ -14,4 +15,10 @@ body {
   font-family: 'League Spartan', sans-serif;
   background-color: var(--green-50);
   font-size: 15px;
+}
+
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
 }
